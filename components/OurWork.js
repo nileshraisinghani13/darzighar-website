@@ -6,6 +6,7 @@ const workItems = [
   { id: 3, category: 'Co-ords', title: 'Brocade Co-ord Set', description: 'Sleeveless deep V-neck blouse with matching wide-leg palazzo pants in rich patchwork brocade. Multicolour paisley and floral motifs with gold zari border.', image: '/images/work-brocade-coord-set.png' },
   { id: 4, category: 'Lehengas', title: 'Black & White Lehenga Set', description: 'Showstopping black & white sequin lehenga set with premium sequins work, elegant bead tassels and graceful dupatta. Perfect for festive occasions.', image: '/images/work-bw-lehenga-set.png' },
   { id: 5, category: 'Co-ords', title: 'Gold Brocade Jacket Set', description: 'Rich gold brocade structured jacket with mandarin collar and button detailing, paired with flared olive sharara pants. Custom-tailored for a festive occasion.', image: '/images/work-gold-brocade-jacket-set.png' },
+  { id: 6, category: 'Co-ords', title: 'Champagne Sequin Jacket Set', description: 'Hip-length champagne jacket with dense fan-motif gold and silver sequin and bead embroidery, paired with draped champagne satin dhoti pants. Perfect for receptions and festive evenings.', image: '/images/work-champagne-sequin-jacket-set.png' },
 ]
 
 const categories = ['All', 'Blouses', 'Suits', 'Co-ords', 'Lehengas']
